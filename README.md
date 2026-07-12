@@ -13,6 +13,7 @@ Reusable, scalable, and production-ready UI components for modern web applicatio
 
 </div>
 
+![Design System](UIDesignSystem.png)
 ---
 
 # 📖 Overview
